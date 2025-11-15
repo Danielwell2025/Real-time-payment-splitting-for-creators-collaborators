@@ -323,7 +323,6 @@
         (ok true)
     )
 )
-
 ;; Remove collaborator from project
 (define-public (remove-collaborator (project-id uint) (collaborator principal))
     (let
