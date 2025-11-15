@@ -35,7 +35,6 @@
         collaborator-count: uint
     }
 )
-
 ;; Collaborator splits - stores each collaborator's split percentage
 (define-map collaborator-splits
     {project-id: uint, collaborator: principal}
