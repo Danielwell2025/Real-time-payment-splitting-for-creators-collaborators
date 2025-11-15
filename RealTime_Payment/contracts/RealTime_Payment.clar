@@ -53,7 +53,6 @@
     uint ;; project-id
     uint ;; balance in micro-STX
 )
-
 ;; Collaborator list for each project (for iteration)
 (define-map project-collaborators
     {project-id: uint, index: uint}
