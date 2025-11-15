@@ -90,7 +90,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new project with collaborators and their split percentages
 (define-public (create-project 
     (name (string-ascii 50))
