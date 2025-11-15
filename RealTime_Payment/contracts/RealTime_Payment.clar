@@ -358,7 +358,6 @@
         (ok true)
     )
 )
-
 ;; Reactivate project
 (define-public (reactivate-project (project-id uint))
     (let
