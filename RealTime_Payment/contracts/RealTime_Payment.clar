@@ -257,7 +257,6 @@
         (ok pending-amount)
     )
 )
-
 ;; Creator updates a collaborator's split percentage
 (define-public (update-collaborator-split 
     (project-id uint) 
