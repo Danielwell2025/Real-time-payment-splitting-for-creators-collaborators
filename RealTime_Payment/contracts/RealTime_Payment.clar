@@ -137,7 +137,6 @@
         (ok project-id)
     )
 )
-
 ;; Helper function to add collaborator
 (define-private (add-collaborator-to-project 
     (collaborator principal) 
