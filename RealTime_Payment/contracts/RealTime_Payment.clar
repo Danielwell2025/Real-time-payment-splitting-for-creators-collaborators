@@ -227,7 +227,6 @@
         (ok true)
     )
 )
-
 ;; Collaborator withdraws their earnings
 (define-public (withdraw-earnings (project-id uint))
     (let
